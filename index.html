@@ -23,13 +23,14 @@
       <div class="row"><span>Geliştiricinin sunucusu</span><b>YOK</b></div>
       <hr>
       <div class="row"><span>Doğum bilgisi</span><span>Telefonun ve kendi iCloud’un</span></div>
+      <div class="row"><span>Kamera görüntüsü</span><span>Telefonunda kalır</span></div>
       <div class="row"><span>Satın alma kaydı</span><span>Apple, RevenueCat</span></div>
       <div class="row"><span>Şehir araması</span><span>Open-Meteo</span></div>
       <div class="row"><span>Sokak haritası</span><span>OpenFreeMap</span></div>
     </div>
 
     <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-    <p class="meta">Esrarlı Akademi · iOS sürüm 1.2.0 ve sonrası · Son güncelleme: 27 Aralık 2026<br>
+    <p class="meta">Esrarlı Akademi · iOS sürüm 1.2.0 ve sonrası · Son güncelleme: 2 Ocak 2027<br>
     Bu uygulama, App Store’da Kuyruklu Yıldız: Astrolog Ol oyununun yerini alır. Oyunun 1.1.2 ve önceki sürümleri için <a href="#eski">12. bölüme</a> bak.</p>
 
     <p class="lead"><b>Doğum bilgilerin geliştiriciye ulaşmaz.</b> Haritan telefonunda hesaplanır. Uygulama yalnızca satın alma, şehir araması ve sokak haritası için aşağıda adı geçen servislere bağlanır.</p>
@@ -74,9 +75,12 @@
     <h2>7. İzinler</h2>
     <ul>
       <li><b>Face ID:</b> uygulama kilidini açarsan kullanılır. Doğrulamayı telefonun yapar, yüz verin uygulamaya verilmez.</li>
-      <li><b>Fotoğraflara ekleme:</b> paylaşım kartını Fotoğraflar’a kaydetmek istersen sorulur. Uygulama fotoğraflarını okumaz.</li>
+      <li><b>Fotoğraflara ekleme:</b> paylaşım kartını Fotoğraflar’a kaydetmek istersen sorulur. Uygulama fotoğraflarını okumaz; yalnızca “Odama getir” için kendin seçtiğin oda fotoğrafını kullanır.</li>
+      <li><b>Kamera (sürüm 2.1.0 ve sonrası):</b> “Odama getir” ekranında doğum haritanı odanın görüntüsü üzerinde göstermek için istenir. Kamera yalnızca bu ekranı sen açtığında çalışır, kapatınca durur. Görüntü telefonunda kalır: kaydedilmez, geliştiriciye ya da başka bir sunucuya gönderilmez. Ses kaydı yapılmaz.</li>
+      <li><b>Hareket (sürüm 2.1.0 ve sonrası):</b> telefonu çevirdiğinde haritanın odada yerinde durması için kullanılır. Bu bilgi de telefonundan çıkmaz.</li>
     </ul>
-    <p>Konum, rehber, kamera ve mikrofon izni istenmez. Reklam, kullanım analizi ya da izleme aracı yoktur.</p>
+    <p>“Odama getir” ekranında çektiğin fotoğraf telefonunda kalır; yalnızca sen paylaşırsan, seçtiğin uygulamaya ya da kişiye gider. Paylaşırken oluşan geçici kopya uygulamanın kendi önbelleğinde tutulur ve uygulamayı kaldırınca silinir. Kamera izni vermek zorunlu değildir; Ayarlar’dan istediğin zaman kapatabilirsin.</p>
+    <p>Konum, rehber ve mikrofon izni istenmez. Reklam, kullanım analizi ya da izleme aracı yoktur.</p>
 
     <h2>8. Hukuki sebep ve yurt dışına aktarım</h2>
     <p>Satın alma verileri, satın aldığın jetonları tanımlamak ve ödemeleri doğrulamak için işlenir (KVKK md. 5/2-c ve 5/2-f). RevenueCat ABD’dedir. Open-Meteo ve OpenFreeMap’in sunucuları da yurt dışında olabilir. 4, 5 ve 6. bölümlerdeki veriler bu nedenle yurt dışına aktarılabilir.</p>
@@ -113,13 +117,14 @@
       <div class="row"><span>Developer’s own server</span><b>NONE</b></div>
       <hr>
       <div class="row"><span>Birth details</span><span>Your phone and your own iCloud</span></div>
+      <div class="row"><span>Camera image</span><span>Stays on your phone</span></div>
       <div class="row"><span>Purchase record</span><span>Apple, RevenueCat</span></div>
       <div class="row"><span>City search</span><span>Open-Meteo</span></div>
       <div class="row"><span>Street map</span><span>OpenFreeMap</span></div>
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Mystic Academy (Esrarlı Akademi) · iOS version 1.2.0 and later · Last updated: December 27, 2026<br>
+    <p class="meta">Mystic Academy (Esrarlı Akademi) · iOS version 1.2.0 and later · Last updated: January 2, 2027<br>
     On the App Store this app replaces the game Zodiac Desk: Astrologer Sim (Kuyruklu Yıldız: Astrolog Ol). For game versions 1.1.2 and earlier, see <a href="#old">section 12</a>.</p>
 
     <p class="lead"><b>Your birth details never reach the developer.</b> Your chart is calculated on your phone. The app connects to the services named below only for purchases, city search and the street map.</p>
@@ -164,9 +169,12 @@
     <h2>7. Permissions</h2>
     <ul>
       <li><b>Face ID:</b> used if you turn on the app lock. Your phone does the check; your face data is not given to the app.</li>
-      <li><b>Adding to Photos:</b> requested if you save a share card to Photos. The app does not read your photos.</li>
+      <li><b>Adding to Photos:</b> requested if you save a share card to Photos. The app does not read your photos; it only uses a room photo you choose yourself for “Bring it into my room”.</li>
+      <li><b>Camera (version 2.1.0 and later):</b> requested on the “Bring it into my room” screen to show your birth chart over the view of your room. The camera runs only when you open this screen and stops when you close it. The image stays on your phone: it is not recorded and is not sent to the developer or any other server. No sound is recorded.</li>
+      <li><b>Motion (version 2.1.0 and later):</b> used to keep the chart in place in your room as you turn your phone. This data does not leave your phone either.</li>
     </ul>
-    <p>The app does not ask for location, contacts, camera or microphone access. It has no advertising, usage analytics or tracking tools.</p>
+    <p>A photo you take on the “Bring it into my room” screen stays on your phone; only if you share it does it go to the app or person you choose. The temporary copy made when you share is kept in the app’s own cache and is deleted when you uninstall the app. Camera access is optional; you can turn it off at any time in Settings.</p>
+    <p>The app does not ask for location, contacts or microphone access. It has no advertising, usage analytics or tracking tools.</p>
 
     <h2>8. Legal basis and international transfers</h2>
     <p>Purchase data is processed to credit the tokens you buy and to verify payments (KVKK Art. 5/2-c and 5/2-f; performance of a contract and legitimate interests under the GDPR). RevenueCat is in the USA. The servers of Open-Meteo and OpenFreeMap may also be outside your country. The data in sections 4, 5 and 6 may therefore be transferred abroad.</p>
